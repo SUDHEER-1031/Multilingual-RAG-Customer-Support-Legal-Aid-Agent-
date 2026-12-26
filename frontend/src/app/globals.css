@@ -1,0 +1,36 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-sans: "Inter", "Nirmala UI", "Noto Sans Devanagari", "Noto Sans Telugu", "Segoe UI", system-ui, -apple-system, sans-serif;
+  --color-brand-primary: #1e40af;
+  --color-brand-accent: #d97706;
+  --color-brand-verified: #059669;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-slate-50 text-slate-900 antialiased transition-colors duration-200 dark:bg-slate-950 dark:text-slate-100;
+    font-family: var(--font-sans);
+  }
+}
+
+@keyframes fadeSlideUp {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-slide-up {
+  animation: fadeSlideUp 0.25s ease-out forwards;
+}

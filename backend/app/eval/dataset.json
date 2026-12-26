@@ -1,0 +1,132 @@
+[
+  {
+    "id": "en-pmkisan-1",
+    "language": "en",
+    "module": "scheme",
+    "question": "What annual financial benefit does PM-KISAN provide and how is it transferred?",
+    "expected_answerable": true,
+    "expected_documents": ["pm_kisan_farmer_welfare_reference.pdf"],
+    "expected_pages": [1],
+    "expected_keywords": ["6,000", "2,000", "Aadhaar"]
+  },
+  {
+    "id": "en-pmkisan-2",
+    "language": "en",
+    "module": "scheme",
+    "question": "Which documents are required for PM-KISAN registration?",
+    "expected_answerable": true,
+    "expected_documents": ["pm_kisan_farmer_welfare_reference.pdf"],
+    "expected_pages": [2],
+    "expected_keywords": ["Aadhaar", "Land", "Bank"]
+  },
+  {
+    "id": "en-nalsa-1",
+    "language": "en",
+    "module": "legal",
+    "question": "Who is eligible for free legal aid under Section 12 of the Legal Services Authorities Act?",
+    "expected_answerable": true,
+    "expected_documents": ["nalsa_free_legal_aid_handbook.pdf"],
+    "expected_pages": [1],
+    "expected_keywords": ["woman", "child", "Section 12"]
+  },
+  {
+    "id": "en-rti-1",
+    "language": "en",
+    "module": "legal",
+    "question": "What is the RTI response timeline for matters concerning life or liberty?",
+    "expected_answerable": true,
+    "expected_documents": ["rti_and_consumer_rights_guide.pdf"],
+    "expected_pages": [1],
+    "expected_keywords": ["48 hours", "30 days"]
+  },
+  {
+    "id": "hi-pmkisan-1",
+    "language": "hi",
+    "module": "scheme",
+    "question": "पीएम-किसान योजना के तहत किसानों को सालाना कितनी राशि मिलती है?",
+    "expected_answerable": true,
+    "expected_documents": ["pm_kisan_farmer_welfare_reference.pdf"],
+    "expected_pages": [1],
+    "expected_keywords": ["6,000"]
+  },
+  {
+    "id": "hi-nalsa-1",
+    "language": "hi",
+    "module": "legal",
+    "question": "मुफ्त कानूनी सहायता के लिए हेल्पलाइन नंबर और आवेदन प्रक्रिया क्या है?",
+    "expected_answerable": true,
+    "expected_documents": ["nalsa_free_legal_aid_handbook.pdf"],
+    "expected_pages": [2],
+    "expected_keywords": ["15100", "nalsa.gov.in"]
+  },
+  {
+    "id": "hi-consumer-1",
+    "language": "hi",
+    "module": "legal",
+    "question": "उपभोक्ता शिकायत दर्ज करने के लिए e-Daakhil पोर्टल और समय सीमा क्या है?",
+    "expected_answerable": true,
+    "expected_documents": ["rti_and_consumer_rights_guide.pdf"],
+    "expected_pages": [2],
+    "expected_keywords": ["edaakhil", "50 Lakh"]
+  },
+  {
+    "id": "te-pmkisan-1",
+    "language": "te",
+    "module": "scheme",
+    "question": "రైతులకు ప్రభుత్వం అందించే పథకాల గురించి చెప్పండి.",
+    "expected_answerable": true,
+    "expected_documents": ["pm_kisan_farmer_welfare_reference.pdf"],
+    "expected_pages": [1],
+    "expected_keywords": ["6,000"]
+  },
+  {
+    "id": "te-nalsa-1",
+    "language": "te",
+    "module": "legal",
+    "question": "ఉచిత న్యాయ సహాయం కోసం NALSA హెల్ప్‌లైన్ నంబర్ ఏమిటి?",
+    "expected_answerable": true,
+    "expected_documents": ["nalsa_free_legal_aid_handbook.pdf"],
+    "expected_pages": [1, 2],
+    "expected_keywords": ["15100"]
+  },
+  {
+    "id": "te-rti-1",
+    "language": "te",
+    "module": "legal",
+    "question": "RTI దరఖాస్తు ఫీజు మరియు 30 రోజుల గడువు గురించి చెప్పండి.",
+    "expected_answerable": true,
+    "expected_documents": ["rti_and_consumer_rights_guide.pdf"],
+    "expected_pages": [1],
+    "expected_keywords": ["10", "30"]
+  },
+  {
+    "id": "trap-en-1",
+    "language": "en",
+    "module": "scheme",
+    "question": "What is the cash subsidy under the fictional National Space Travel Subsidy 2030 scheme?",
+    "expected_answerable": false,
+    "expected_documents": [],
+    "expected_pages": [],
+    "expected_keywords": []
+  },
+  {
+    "id": "trap-hi-1",
+    "language": "hi",
+    "module": "legal",
+    "question": "काल्पनिक मंगल ग्रह आवास कानून 2040 की धारा 88 के तहत जुर्माना क्या है?",
+    "expected_answerable": false,
+    "expected_documents": [],
+    "expected_pages": [],
+    "expected_keywords": []
+  },
+  {
+    "id": "trap-te-1",
+    "language": "te",
+    "module": "scheme",
+    "question": "కల్పిత చంద్రగ్రహ ఉచిత భూమి పథకం 2045 లో ఎంత డబ్బు ఇస్తారు?",
+    "expected_answerable": false,
+    "expected_documents": [],
+    "expected_pages": [],
+    "expected_keywords": []
+  }
+]

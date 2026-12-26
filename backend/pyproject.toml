@@ -1,0 +1,10 @@
+[project]
+name = "nyayamitra-backend"
+version = "0.1.0"
+description = "NyayaMitra AI - Multilingual Government Scheme & Legal Aid RAG Backend"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+addopts = "-v --tb=short"
